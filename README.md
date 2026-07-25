@@ -10,6 +10,12 @@
 
 Some notifications arrive while you're looking away: on another display, across the room, or with the sound off. Edgification answers with light. A soft glow traces the edge of your screen, holds for a moment, then fades — present enough to catch your eye, quiet enough to stay out of your way.
 
+## Installation
+
+```bash
+brew install --cask otakiano/tap/edgification
+```
+
 ## Features
 
 - **Three ways to catch your eye** — Glow, Pulse and Sweep
@@ -31,12 +37,6 @@ Some notifications arrive while you're looking away: on another display, across 
 **Harder still to miss** — turn any effect to rainbow.
 
 ![Rainbow glow effect](docs/effects/glow-rainbow.webp)
-
-## Install
-
-```bash
-brew install --cask otakiano/tap/edgification
-```
 
 ## Pricing
 
